@@ -155,7 +155,7 @@ These same images are reconstructed using all three models to compare how increa
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/mieraf-one/AutoEncoder
 cd learning-without-labels
 ```
 
